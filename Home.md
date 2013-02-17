@@ -7,7 +7,6 @@ One of the main component is the algorithm that determines the next parameter va
 The input argument of the objective function is `p`, a list of parameter values. This contains both the parameter that estimated and all other important parameters like grid sizes, calibrated parameters, etc...
 
 It should return a list `res` with the following elements:
-
  - `p` : the list of parameters stored back
  - `value` : the objective value of the function evaluated at `p`
  - `sim.moments` : a data.table of the simulated moments with a column `name` and a column `value`.
