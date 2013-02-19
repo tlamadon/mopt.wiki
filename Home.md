@@ -26,6 +26,7 @@ an algo takes the following arguments:
    - `value` the objective value 
  - `last` : a integer that indicates the value of the last evaluation
  - `opts` : a list of configuration paramaters for the algorithm
+ - `params`: a data.table of the parameters to sample with bounds
  - `priv` : a list that stores the internal state of the list. This will facilitate the interuption and restarting of a given algorithm.
 
 
