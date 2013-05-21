@@ -20,6 +20,10 @@ It should return a list `res` with the following elements:
  - `infos` : a list of additional information that could be relevant.
  - `time` : time spent in the function evaluation
 
+## Example
+
+To see a very basic example see the [joint normal objective function](https://github.com/tlamadon/mopt/blob/master/R/objfc.norm2.r).
+
 # Algo interface
 
 The algorithm is the code that decides on how to explore the space of the parameters. The packages comes with several implemented algorithms that can be used in parallel, but the user can easily design its own.
@@ -46,5 +50,4 @@ An algo takes the following arguments:
 
 
  
-
 
