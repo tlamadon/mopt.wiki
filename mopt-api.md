@@ -6,12 +6,12 @@ One of the main component is the algorithm that determines the next parameter va
 
 The objective function is a key element, it represents the problem the use is trying to solve. Taking a list of input parameters, this function will return an overall criteria to be minimized as well as additional infomrmations about the solution. In particular it should return the values of the moments used to form the overall crtiteria.
 
-## inputs
+### inputs
 
  - `p` a list of parameter values. This contains both the parameter that estimated and all other important parameters like grid sizes, calibrated parameters, etc...
  - `ms`a list of moments to consider
 
-## outputs
+### outputs
 
 It should return a list `res` with the following elements:
  - `p` : the list of parameters stored back
@@ -20,7 +20,7 @@ It should return a list `res` with the following elements:
  - `infos` : a list of additional information that could be relevant.
  - `time` : time spent in the function evaluation
 
-## Example
+### Example
 
 To see a very basic example see the [joint normal objective function](https://github.com/tlamadon/mopt/blob/master/R/objfc.norm2.r).
 
@@ -28,7 +28,7 @@ To see a very basic example see the [joint normal objective function](https://gi
 
 The algorithm is the code that decides on how to explore the space of the parameters. The packages comes with several implemented algorithms that can be used in parallel, but the user can easily design its own.
 
-# inputs
+## inputs
 
 An algo takes the following arguments:
 
@@ -44,7 +44,7 @@ An algo takes the following arguments:
  - `params` a data.table of the parameters to sample with bounds
  - `priv`  a list that stores the internal state of the list. This will facilitate the interuption and restarting of a given algorithm.
 
-# outputs
+## outputs
 
  - a list of parameters to evaluate.
 
