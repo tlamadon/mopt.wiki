@@ -39,7 +39,7 @@ An algo takes the following arguments:
    - `m.*` are moment values
    - `d.*` are additional informations like convergence
    - `value` the objective value 
- - `last`  a integer that indicates the value of the last evaluation
+ - `evals` a data.frame with the new evaluations
  - `opts`  a list of configuration paramaters for the algorithm
  - `pdesc` a data.table of the parameters to sample with bounds
  - `priv`  a list that stores the internal state of the list. This will facilitate the interuption and restarting of a given algorithm.
@@ -51,6 +51,7 @@ The return value consist of the private object that can be used to store some in
  - a list object with the following fields:
    - `ps` a list of list of parameters. The mains list should be of the size of the number of chains
    - `priv` internal state that will be given back at next evaluation
+   - `evals` the new values with accepted/rejected draws
 
 
  
