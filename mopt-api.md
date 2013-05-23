@@ -46,7 +46,11 @@ An algo takes the following arguments:
 
 ## outputs
 
- - a list of parameters to evaluate.
+The return value consist of the private object that can be used to store some internal state and a list of parameter sets to be sent to the worker nodes. 
+
+ - a list object with the following fields:
+   - `ps` a list of list of parameters. The mains list should be of the size of the number of chains
+   - `priv` internal state that will be given back at next evaluation
 
 
  
