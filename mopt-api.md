@@ -28,7 +28,7 @@ To see a very basic example see the [joint normal objective function](https://gi
 
 The algorithm is the code that decides on how to explore the space of the parameters. The packages comes with several implemented algorithms that can be used in parallel, but the user can easily design its own.
 
-## inputs
+### inputs
 
 An algo takes the following arguments:
 
@@ -44,7 +44,7 @@ An algo takes the following arguments:
  - `params` a data.table of the parameters to sample with bounds
  - `priv`  a list that stores the internal state of the list. This will facilitate the interuption and restarting of a given algorithm.
 
-## outputs
+### outputs
 
 The return value consist of the private object that can be used to store some internal state and a list of parameter sets to be sent to the worker nodes. 
 
