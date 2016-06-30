@@ -19,6 +19,7 @@ It should return a list `res` with the following elements:
  - `sm` : a data.table of the simulated moments with a column `name` and a column `value`.
  - `infos` : a list of additional information that could be relevant.
  - `time` : time spent in the function evaluation
+ - `chain` : the chain number, `p` should contain it too.
 
 ### Example
 
